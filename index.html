@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Banky Web — Creative Portfolio Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-grid">
+    <aside class="sidebar" aria-label="Main navigation">
+      <div class="profile">
+        <img src="./images/download.jpg" alt="Profile photo" class="avatar">
+        <h2 class="name">Banky</h2>
+        <p class="bio">Frontend Dev & Designer — crafting usable, beautiful interfaces.</p>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#stats">Stats</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#quickstart">Quick Start</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="social">
+        <a aria-label="Twitter" href="https://x.com/AbdkareemBanky">TW</a>
+        <a aria-label="Dribbble" href="https://web.facebook.com/abdkareem.banky.1">FB</a>
+        <a aria-label="Github" href="#">IG</a>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main id="main">
+      <!-- HERO -->
+      <header id="home" class="hero">
+        <div class="hero-inner">
+          <h1 id="title">Welcome to Banky web Portfolio</h1>
+          <p id="description">“Design is not just what it looks like and feels like. Design is how it works”</p>
+          <a class="btn" href="#features">Start Exploring</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true"></div>
+      </header>
+
+      <!-- FEATURES -->
+      <section id="features" class="section features">
+        <h2>Features</h2>
+        <div class="features-grid">
+          <article class="card">
+            <div class="icon">🎨</div>
+            <h3>Share Your Designs</h3>
+            <p>Upload projects, describe your process and gather feedback.</p>
+          </article>
+          <article class="card">
+            <div class="icon">📈</div>
+            <h3>Track Progress</h3>
+            <p>Progress bars and milestones to help you stay on course.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🤝</div>
+            <h3>Connect with Others</h3>
+            <p>Discover collaborators, mentors, and creative peers.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⚙️</div>
+            <h3>Customizable Profiles</h3>
+            <p>Personalize your presence with themes and portfolios.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- STATS -->
+      <section id="stats" class="section stats">
+        <h2>Stats & Progress</h2>
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="num">24</div>
+            <div class="label">Projects Completed</div>
+          </div>
+          <div class="stat">
+            <div class="num">80</div>
+            <div class="label">Designs Shared</div>
+          </div>
+          <div class="stat">
+            <div class="num">102</div>
+            <div class="label">Feedback Received</div>
+          </div>
+        </div>
+
+        <div class="progress-rows">
+          <div class="progress-item">
+            <label>UI Overhaul</label>
+            <div class="progress"><div class="progress-fill" style="width: 70%"></div></div>
+          </div>
+          <div class="progress-item">
+            <label>Portfolio Build</label>
+            <div class="progress"><div class="progress-fill" style="width: 40%"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PORTFOLIO -->
+      <section id="portfolio" class="section portfolio">
+        <h2>Portfolio Showcase</h2>
+        <div class="portfolio-grid">
+          <!-- 6 sample cards -->
+          <article class="portfolio-card">
+            <img src="./images/36fad55d-5533-4fa5-b5ba-c0cd00568843.png" alt="Project image 1">
+            <div class="portfolio-meta">
+              <h3>Project One</h3>
+              <p>Construction Website.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <img src="./images/3ee175c5-506c-4b87-838f-ffe4954c932a.png" alt="Project image 2">
+            <div class="portfolio-meta">
+              <h3>Project Two</h3>
+              <p>TheTruth Website.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <img src="./images/bcec4e30-be4d-4a6e-8e7d-6c98cbee951e.png" alt="Project image 3">
+            <div class="portfolio-meta">
+              <h3>Project Three</h3>
+              <p>School Website.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <img src="./images/c113c249-9ea2-44c1-bf0b-ae505d86590d.png" alt="Project image 4">
+            <div class="portfolio-meta">
+              <h3>Project Four</h3>
+              <p>Blog Website.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <img src="./images/e5aa0b3e-893b-4aaf-951c-1d8b1ded60a6.png" alt="Project image 5">
+            <div class="portfolio-meta">
+              <h3>Project Five</h3>
+              <p>HumanityFirst Website.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <img src="./images/ef48aeed-9182-464a-ae1e-c022ef098c1d.png" alt="Project image 6">
+            <div class="portfolio-meta">
+              <h3>Project Six</h3>
+              <p>Hotel Website.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section id="pricing" class="section pricing">
+        <h2>Pricing</h2>
+        <div class="pricing-grid">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="price">$0<span>/month</span></p>
+            <ul>
+              <li>3 projects</li>
+              <li>Community support</li>
+            </ul>
+            <button class="btn-outline">Choose</button>
+          </div>
+
+          <div class="plan popular">
+            <h3>Pro</h3>
+            <p class="price">$29<span>/month</span></p>
+            <ul>
+              <li>Unlimited projects</li>
+              <li>Priority feedback</li>
+            </ul>
+            <button class="btn">Get Pro</button>
+          </div>
+
+          <div class="plan">
+            <h3>Premium</h3>
+            <p class="price">$59<span>/month</span></p>
+            <ul>
+              <li>Team seats</li>
+              <li>Custom review</li>
+            </ul>
+            <button class="btn-outline">Choose</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section id="testimonials" class="section testimonials">
+        <h2>Testimonials</h2>
+        <div class="test-grid">
+          <blockquote class="test-card">
+            <img src="./images/download (2).jpg" alt="User photo">
+            <p>"Designer’s Hub helped me find collaborators and improve my workflow."</p>
+            <cite>— Sarah, UI Designer</cite>
+          </blockquote>
+
+          <blockquote class="test-card">
+            <img src="./images/download.jpg" alt="User photo">
+            <p>"The feedback system is so helpful for growth."</p>
+            <cite>— Mark, Frontend Dev</cite>
+          </blockquote>
+
+          <blockquote class="test-card">
+            <img src="./images/download (1).jpg" alt="User photo">
+            <p>"Great community and clean portfolio templates."</p>
+            <cite>— Amina, Product Designer</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- QUICK START -->
+      <section id="quickstart" class="section quickstart">
+        <h2>How to Get Started</h2>
+        <ol class="steps">
+          <li><strong>Create an account</strong> — sign up with your email.</li>
+          <li><strong>Upload your first project</strong> — add images and details.</li>
+          <li><strong>Share & get feedback</strong> — invite peers and iterate.</li>
+        </ol>
+      </section>
+
+      <!-- FOOTER -->
+      <footer id="contact" class="footer">
+        <div class="footer-inner">
+          <div class="mini-profile">
+            <img src="./images/6858504.png" alt="mini avatar" class="mini-avatar">
+            <div class="mini-profile-info">
+              <h4>Banky</h4>
+              <p>Frontend Dev & Designer</p>
+            </div>
+          </div>
+
+          <form class="contact-form" aria-label="Contact form">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name">
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com">
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="3" placeholder="Write a short message"></textarea>
+            </label>
+            <button class="btn" type="submit">Send</button>
+          </form>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="year"></span> Bankyweb — Built with HTML & CSS</p>
+        </div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

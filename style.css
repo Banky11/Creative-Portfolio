@@ -1,0 +1,142 @@
+:root{
+  --indigo: #4F46E5;
+  --bg: #F3F4F6;
+  --text: #111827;
+  --card: #FFFFFF;
+  --muted: #6B7280;
+  --radius: 12px;
+  --gap: 20px;
+  --max-width: 1200px;
+
+  --ff-heading: "Poppins", sans-serif;
+  --ff-body: "Inter", system-ui, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:var(--ff-body);
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+.app-grid{
+  display:grid;
+  grid-template-columns: 280px 1fr;
+  gap:var(--gap);
+  max-width:var(--max-width);
+  margin:30px auto;
+  padding:0 20px;
+}
+
+.sidebar{
+  background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.8));
+  border-radius:var(--radius);
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  min-height:200px;
+  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+}
+.profile{text-align:center}
+.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 10px}
+.name{font-family:var(--ff-heading);margin:0;font-size:1.1rem}
+.bio{color:var(--muted);font-size:0.95rem;margin:6px 0 0}
+.nav ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.nav a{
+  text-decoration:none;color:var(--text);padding:8px;border-radius:8px;display:inline-block;
+}
+.nav a:hover{background:rgba(79,70,229,0.08);color:var(--indigo)}
+.social{display:flex;gap:8px;justify-content:center}
+.social a{display:inline-block;background:#eef2ff;color:var(--indigo);width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+
+main{min-height:100vh}
+.hero{
+  display:grid;
+  grid-template-columns: 1fr 320px;
+  gap:var(--gap);
+  align-items:center;
+  background: linear-gradient(180deg, rgba(79,70,229,0.06), rgba(79,70,229,0.03));
+  padding:28px;
+  border-radius:var(--radius);
+  box-shadow: 0 6px 18px rgba(15,23,42,0.04);
+}
+.hero-inner h1{font-family:var(--ff-heading);margin:0;font-size:1.9rem;color:var(--indigo)}
+.hero-inner p{color:var(--muted);margin:10px 0 18px}
+.btn{background:var(--indigo);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;display:inline-block}
+.btn-outline{border:1px solid rgba(17,24,39,0.08);background:transparent;padding:8px 14px;border-radius:8px}
+.hero-visual{background:linear-gradient(135deg, rgba(79,70,229,0.2), rgba(99,102,241,0.08));height:160px;border-radius:10px;}
+
+.section{margin-top:22px;padding:18px;background:transparent}
+.section h2{font-family:var(--ff-heading);margin:0 0 14px}
+
+.features-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04);transition:transform .2s, box-shadow .2s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,0.08)}
+.card .icon{font-size:22px;margin-bottom:8px}
+
+.stats-grid{display:flex;gap:18px}
+.stat{background:var(--card);padding:14px;border-radius:10px;flex:1;text-align:center;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+.stat .num{font-family:var(--ff-heading);font-size:1.6rem;color:var(--indigo)}
+.progress-rows{margin-top:12px}
+.progress{background:#e6e9ef;border-radius:999px;height:12px;overflow:hidden}
+.progress-fill{background:var(--indigo);height:100%;border-radius:999px;transition:width .6s}
+
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+.portfolio-card{background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 8px 24px rgba(15,23,42,0.05);transition:transform .18s}
+.portfolio-card img{width:100%;height:180px;object-fit:cover;display:block;filter:brightness(0.95);transition:filter .18s}
+.portfolio-card:hover{transform:translateY(-8px)}
+.portfolio-card:hover img{filter:brightness(0.65)}
+.portfolio-meta{padding:12px}
+
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.plan{background:var(--card);padding:16px;border-radius:12px;text-align:center;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+.plan.popular{border:2px solid var(--indigo);transform:scale(1.02)}
+.price{font-family:var(--ff-heading);font-size:1.6rem;color:var(--indigo);margin:8px 0}
+
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.test-card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 8px 20px rgba(15,23,42,0.05)}
+
+.steps{background:var(--card);padding:16px;border-radius:10px;list-style:decimal;padding-left:26px}
+
+.footer{margin-top:20px;background:transparent;padding:20px}
+.footer-inner{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.mini-profile{display:flex;gap:10px;align-items:center}
+.contact-form{max-width:480px;display:flex;flex-direction:column;gap:10px}
+.contact-form input, .contact-form textarea{padding:8px;border-radius:8px;border:1px solid #e6e9ef}
+
+@media (max-width: 1024px){
+  .portfolio-grid{grid-template-columns:repeat(2,1fr)}
+  .features-grid{grid-template-columns:repeat(2,1fr)}
+  .test-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media (max-width: 768px){
+  .app-grid{grid-template-columns:1fr; margin:18px auto;padding:0 12px}
+  .sidebar{order:-1;display:flex;flex-direction:row;align-items:center;gap:12px;padding:12px}
+  .profile{display:flex;align-items:center;gap:12px}
+  .nav{display:none} /* for compact mobile; you could add a toggle later */
+  .hero{grid-template-columns:1fr;gap:12px;padding:16px}
+  .portfolio-grid{grid-template-columns:1fr}
+  .features-grid{grid-template-columns:1fr}
+  .pricing-grid{grid-template-columns:1fr}
+  .test-grid{grid-template-columns:1fr}
+}
+
+@media (max-width: 375px){
+  .hero-inner h1{font-size:1.4rem}
+  .avatar{width:64px;height:64px}
+}
+
+@keyframes slideFade {
+  from{opacity:0; transform:translateY(10px)}
+  to{opacity:1; transform:none}
+}
+.hero-inner{animation: slideFade .9s ease both}
+
+.btn, .btn-outline{cursor:pointer}
+.mini-avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;display:block}
